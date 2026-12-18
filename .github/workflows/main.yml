@@ -1,0 +1,13 @@
+Name: Kundan Kumar
+
+on:
+   push:
+     branches: [main]
+
+     jobs: 
+     Demo:
+       runs- on: ubuntu-latest
+
+       steps: 
+       - name: Greetings
+       run: echo "Hello from Kundan"
